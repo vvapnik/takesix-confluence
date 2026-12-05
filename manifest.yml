@@ -1,0 +1,30 @@
+# TakeSix macro for Confluence Cloud.
+# Runs on Atlassian: no egress, no remotes, no scopes. The diagram is stored
+# in the macro's own config, inside the page.
+modules:
+  macro:
+    - key: takesix-diagram
+      title: TakeSix diagram
+      description: A diagram you can click into. Paste a .takesix.json document; it stays in the page.
+      icon: resource:macro;icon.svg
+      category: data-and-charts
+      resource: macro
+      config:
+        resource: config
+        title: TakeSix diagram
+        viewportSize: large
+        openOnInsert: true
+resources:
+  - key: macro
+    path: static/macro
+  - key: config
+    path: static/config
+permissions:
+  content:
+    styles:
+      # The viewer positions blocks with inline style attributes.
+      - unsafe-inline
+app:
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/d8a7ec7e-ffdd-4995-ac7a-6bcd2182f782
