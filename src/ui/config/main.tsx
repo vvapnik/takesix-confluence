@@ -64,7 +64,7 @@ function Config({ initial }: { initial: MacroConfig }) {
           value={text}
           spellCheck={false}
           onChange={e => setText(e.target.value)}
-          placeholder='Paste a .takesix.json document, or load it from a file: { "takesix": "1.0", "title": "…", "blocks": [ … ] }'
+          placeholder='Paste a .takesix.json document, or load it from a file: { "takesix": "1.3", "title": "…", "blocks": [ … ] }'
         />
         {inline.error ? (
           <div className="message error">{inline.error}</div>
